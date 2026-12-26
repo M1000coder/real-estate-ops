@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Viewing to offer rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Offers",
+    "default": 9.0
+   },
+   {
+    "label": "Viewings",
+    "default": 64.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Listing to sale days",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Total days on market",
+    "default": 1120.0
+   },
+   {
+    "label": "Sold",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Commission pipeline",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Listings",
+    "default": 26.0
+   },
+   {
+    "label": "Average price (\u20ac)",
+    "default": 285000.0
+   },
+   {
+    "label": "Fee (%)",
+    "default": 3.2
+   },
+   {
+    "label": "Close rate (%)",
+    "default": 42.0
+   }
+  ],
+  "expr": "a*b*c/100*d/100"
+ },
+ {
+  "name": "Average sale price",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Total sales (\u20ac)",
+    "default": 3990000.0
+   },
+   {
+    "label": "Sold",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Price reduction share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Reduced listings",
+    "default": 8.0
+   },
+   {
+    "label": "Listings",
+    "default": 26.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Rental yield",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Annual rent (\u20ac)",
+    "default": 13200.0
+   },
+   {
+    "label": "Price (\u20ac)",
+    "default": 240000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Management fee income",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Units managed",
+    "default": 148.0
+   },
+   {
+    "label": "Average rent (\u20ac)",
+    "default": 920.0
+   },
+   {
+    "label": "Fee (%)",
+    "default": 7.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Vacancy loss",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Empty units",
+    "default": 5.0
+   },
+   {
+    "label": "Average rent (\u20ac)",
+    "default": 920.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Lead conversion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Instructions",
+    "default": 11.0
+   },
+   {
+    "label": "Leads",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Viewing no-show rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "No-shows",
+    "default": 8.0
+   },
+   {
+    "label": "Viewings booked",
+    "default": 72.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Cost per instruction",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Marketing spend (\u20ac)",
+    "default": 4200.0
+   },
+   {
+    "label": "Instructions",
+    "default": 11.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Break-even sales",
+  "unit": "sales/month",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 18400.0
+   },
+   {
+    "label": "Commission per sale (\u20ac)",
+    "default": 9120.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
